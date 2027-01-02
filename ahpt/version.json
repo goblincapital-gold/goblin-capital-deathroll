@@ -1,5 +1,5 @@
 {
-  "version": "1.12.0",
+  "version": "1.13.0",
   "url": "https://goblin.capital",
-  "notes": "Uses much less memory (especially in the tray), item icons that failed to load are tried again, and the About window no longer overlaps."
+  "notes": "Item icons load again, an Alert column in the item list, notifications that open the item, clearer price bar shapes and a Show in folder button for your data."
 }
